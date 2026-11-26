@@ -41,3 +41,14 @@ A separate seven-feature CatBoost model was trained for the December chart becau
 
 3. Open `freight_rate_prediction.ipynb` in Google Colab or Jupyter Notebook.
 4. Provide the assessment
+5. Run the notebook cells in order to reproduce the analysis, training, and predictions.
+
+Assessment Scoring
+
+The supplied score.py script validates the prediction files and generates the December prediction chart.
+
+Run:
+
+python score.py --predictions validation_predictions.csv --december-predictions december_chart_inputs_completed.csv
+
+The final hidden validation metrics are calculated by Spotter after submission.
